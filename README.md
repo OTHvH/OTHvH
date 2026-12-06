@@ -1,7 +1,4 @@
 <div align="center">
-
-# OTHvH
-
 **Computer Science guy · "I use Arch btw" · Curious by default (KaliCurious)**
 
 Building things. Breaking things. Understanding what happens by trial & error.
